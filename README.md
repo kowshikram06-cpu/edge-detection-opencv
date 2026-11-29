@@ -50,10 +50,7 @@ Display all edge-detected images for comparison.
 
 ---
 
-## Developed By
 
-- **Name:**  Narendhiran P 
-- **Register No:**  212224230177
 
 ## Program 
 ```py
